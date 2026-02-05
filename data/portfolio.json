@@ -1,0 +1,36 @@
+{
+  "tracked": [
+    {
+      "id": "berachain-2026",
+      "name": "Berachain",
+      "chain": "berachain",
+      "status": "active",
+      "invested": 0,
+      "timeSpent": 0,
+      "notes": "",
+      "trackedAt": "2026-02-05T06:32:57.176Z",
+      "estimatedValue": {
+        "min": 1000,
+        "max": 5000,
+        "currency": "USDC"
+      }
+    },
+    {
+      "id": "paradex-2026",
+      "name": "Paradex",
+      "chain": "starknet",
+      "status": "active",
+      "invested": 100,
+      "timeSpent": 0,
+      "notes": "",
+      "trackedAt": "2026-02-05T06:32:57.331Z",
+      "estimatedValue": {
+        "min": 500,
+        "max": 2000,
+        "currency": "USDC"
+      }
+    }
+  ],
+  "totalInvested": 100,
+  "totalTimeSpent": 0
+}

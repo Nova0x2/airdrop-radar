@@ -1,0 +1,194 @@
+{
+  "lastUpdated": "2026-02-05T06:30:00Z",
+  "opportunities": [
+    {
+      "id": "megaeth-2026",
+      "name": "MegaETH",
+      "chain": "megaeth",
+      "type": "testnet",
+      "status": "active",
+      "estimatedValue": { "min": 500, "max": 2000, "currency": "USDC" },
+      "timeRequired": "2h/week",
+      "costRequired": 0,
+      "eligibility": ["wallet_age_30d", "testnet_activity"],
+      "deadline": "2026-03-15",
+      "confidence": "high",
+      "source": "official_announcement",
+      "description": "L2 scaling solution. Testnet is live, complete quests on their portal.",
+      "links": {
+        "official": "https://megaeth.com",
+        "guide": "https://megaeth.com/testnet"
+      },
+      "tasks": [
+        "Bridge testnet ETH",
+        "Swap on testnet DEX",
+        "Mint testnet NFT",
+        "Complete weekly quests"
+      ]
+    },
+    {
+      "id": "berachain-2026",
+      "name": "Berachain",
+      "chain": "berachain",
+      "type": "testnet",
+      "status": "active",
+      "estimatedValue": { "min": 1000, "max": 5000, "currency": "USDC" },
+      "timeRequired": "3h/week",
+      "costRequired": 0,
+      "eligibility": ["galxe_quests", "testnet_activity"],
+      "deadline": "TBA",
+      "confidence": "high",
+      "source": "official_announcement",
+      "description": "Proof of Liquidity L1. bArtio testnet live with BGT farming.",
+      "links": {
+        "official": "https://berachain.com",
+        "testnet": "https://bartio.berachain.com"
+      },
+      "tasks": [
+        "Claim faucet BERA",
+        "Provide liquidity",
+        "Delegate BGT",
+        "Complete Galxe quests"
+      ]
+    },
+    {
+      "id": "hyperliquid-2026",
+      "name": "Hyperliquid",
+      "chain": "hyperliquid",
+      "type": "mainnet",
+      "status": "active",
+      "estimatedValue": { "min": 200, "max": 1000, "currency": "USDC" },
+      "timeRequired": "1h/week",
+      "costRequired": 50,
+      "eligibility": ["usdc_deposit", "trading_volume"],
+      "deadline": "TBA",
+      "confidence": "medium",
+      "source": "community_intel",
+      "description": "Perps DEX with native token coming. Points system active.",
+      "links": {
+        "official": "https://hyperliquid.xyz"
+      },
+      "tasks": [
+        "Deposit USDC",
+        "Trade perps",
+        "Refer friends",
+        "Maintain activity"
+      ]
+    },
+    {
+      "id": "abstract-2026",
+      "name": "Abstract",
+      "chain": "abstract",
+      "type": "mainnet",
+      "status": "active",
+      "estimatedValue": { "min": 100, "max": 500, "currency": "USDC" },
+      "timeRequired": "30min/week",
+      "costRequired": 10,
+      "eligibility": ["bridge_funds", "use_apps"],
+      "deadline": "TBA",
+      "confidence": "medium",
+      "source": "community_intel",
+      "description": "Consumer-focused L2. Bridge and use apps for potential airdrop.",
+      "links": {
+        "official": "https://abs.xyz"
+      },
+      "tasks": [
+        "Bridge ETH to Abstract",
+        "Use native apps",
+        "Mint on NFT platforms"
+      ]
+    },
+    {
+      "id": "paradex-2026",
+      "name": "Paradex",
+      "chain": "starknet",
+      "type": "mainnet",
+      "status": "active",
+      "estimatedValue": { "min": 500, "max": 2000, "currency": "USDC" },
+      "timeRequired": "1h/week",
+      "costRequired": 100,
+      "eligibility": ["usdc_deposit", "trading_activity"],
+      "deadline": "TBA",
+      "confidence": "high",
+      "source": "official_announcement",
+      "description": "Perps on Starknet. 20% allocation confirmed for users.",
+      "links": {
+        "official": "https://paradex.trade"
+      },
+      "tasks": [
+        "Deposit USDC",
+        "Trade perps",
+        "Maintain weekly volume"
+      ]
+    },
+    {
+      "id": "monad-2026",
+      "name": "Monad",
+      "chain": "monad",
+      "type": "testnet",
+      "status": "upcoming",
+      "estimatedValue": { "min": 1000, "max": 10000, "currency": "USDC" },
+      "timeRequired": "TBA",
+      "costRequired": 0,
+      "eligibility": ["testnet_access", "discord_active"],
+      "deadline": "TBA",
+      "confidence": "high",
+      "source": "official_announcement",
+      "description": "High-performance EVM L1. Testnet launching soon.",
+      "links": {
+        "official": "https://monad.xyz"
+      },
+      "tasks": [
+        "Join Discord",
+        "Apply for testnet access",
+        "Prepare wallet"
+      ]
+    },
+    {
+      "id": "initia-2026",
+      "name": "Initia",
+      "chain": "initia",
+      "type": "testnet",
+      "status": "active",
+      "estimatedValue": { "min": 300, "max": 1500, "currency": "USDC" },
+      "timeRequired": "2h/week",
+      "costRequired": 0,
+      "eligibility": ["testnet_activity"],
+      "deadline": "TBA",
+      "confidence": "medium",
+      "source": "community_intel",
+      "description": "Interwoven rollups. Testnet active with quests.",
+      "links": {
+        "official": "https://initia.xyz"
+      },
+      "tasks": [
+        "Complete testnet tasks",
+        "Bridge between minitias",
+        "Stake tokens"
+      ]
+    },
+    {
+      "id": "zora-2026",
+      "name": "Zora",
+      "chain": "zora",
+      "type": "mainnet",
+      "status": "active",
+      "estimatedValue": { "min": 50, "max": 300, "currency": "USDC" },
+      "timeRequired": "30min/week",
+      "costRequired": 5,
+      "eligibility": ["mint_activity", "create_content"],
+      "deadline": "TBA",
+      "confidence": "medium",
+      "source": "community_intel",
+      "description": "NFT-focused L2. Regular mints and creator activity.",
+      "links": {
+        "official": "https://zora.co"
+      },
+      "tasks": [
+        "Mint trending collections",
+        "Create content",
+        "Collect rewards"
+      ]
+    }
+  ]
+}
